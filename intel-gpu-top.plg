@@ -96,9 +96,10 @@ rm -f $(ls /boot/config/plugins/&name;/intel.gpu.top*.txz 2>/dev/null|grep -v '&
 <INLINE>
 **Intel GPU TOP**
 
-This plugin adds the tool 'intel_gpu_top' to your unRAID server and also enables your Intel iGPU from the installation of this plugin on, so no edits to the 'go' file or creation of other files are necessary.
-To see the usage of your iGPU open up the unRAID Terminal and type in 'intel_gpu_top' (without quotes).
-This plugin satisfies installation prerequisites of the GPU Statistics plugin from Community Apps. With both plugins installed you can display Intel GPU utilization on the unRAID Dashboard.
+This plugin adds the tool 'intel_gpu_top' to your Unraid server and loads Unraid's own Intel graphics driver (i915) for your Intel GPU, so no edits to the 'go' file or creation of other files are necessary.
+To see the usage of your GPU open up the Unraid Terminal and type in 'intel_gpu_top' (without quotes).
+This plugin satisfies installation prerequisites of the GPU Statistics plugin from Community Apps. With both plugins installed you can display Intel GPU utilization on the Unraid Dashboard.
+The plugin contains no GPU drivers: whether a given Intel GPU works depends on your Unraid version, so the integrated GPU of a newer CPU needs an Unraid release that supports it.
 </INLINE>
 </FILE>
 
