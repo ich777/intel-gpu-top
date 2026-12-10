@@ -12,6 +12,14 @@ This is the repository for the Intel-GPU-TOP plugin.
 
 The plugin contains no GPU drivers. Whether a given Intel GPU works (also for hardware transcoding) depends on the Linux kernel of your Unraid version: the integrated GPU of a newer CPU needs an Unraid release that supports it, and updating or removing this plugin does not change that.
 
+## Is my Intel GPU supported?
+
+Intel lists its GPUs by PCI ID and codename, with the first Linux kernel version that supports each: https://dgpu-docs.intel.com/devices/hardware-table.html
+
+- Your GPU's PCI ID: `lspci -nn | grep -Ei 'VGA|DISPLAY'` (for example `[8086:5927]`, the ID is `5927`).
+- Your Unraid kernel version: `uname -r`.
+- Intel CPUs whose model name ends in F (for example i9-12900KF) have no integrated GPU.
+
 ## Check that it works
 
 - `ls /dev/dri` lists `renderD128` (or a similar render device).
